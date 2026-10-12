@@ -1,30 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+     
     <meta name="description"
           content="Personal profile and mini-portfolio of Roger Domah Jr, a Computer Information Systems student at Africa University.">
 
     <title>Roger Domah Jr | CIS Student Portfolio</title>
+      <script src="https://cdn.tailwindcss.com/3.4.17">
+         tailwind.config = {
+            theme: { extend: { colors: {
+                ink: "#14213d",
+                navy: "#1f3a68",
+                brand: "#fca311",
+                line: "#d5dbe6"
+            } } }
+        };
+      </script>
+      <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Header -->
-    <header>
+    <header class="site-header">
+         <img src="./profilepic.jpg"
+             alt="Profile picture of Roger Domah Jr"
+             class="avatar">
+         
+         <div >
         <h1>Roger Domah Jr</h1>
-        <p>Computer Information Systems Student | Technology Enthusiast</p>
+        <p class="school">Computer Information Systems Student </p>
+        <p class="role">Africa University | Technology Enthusiast</p>  
+        </div>
+        
     </header>
 
     <!-- Navigation -->
     <nav aria-label="Main navigation">
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#article">Article</a></li>
-            <li><a href="#contact">Contact</a></li>
+        <ul class="flex flex-wrap justify-center gap-x-6 gap-y-1 px-4 py-3 md:justify-start md:px-12">
+            <li><a href="#home" class="font-medium text-white hover:text-brand">Home</a></li>
+            <li><a href="#about" class="font-medium text-white hover:text-brand">About Me</a></li>
+            <li><a href="#article" class="font-medium text-white hover:text-brand">Article</a></li>
+            <li><a href="#contact" class="font-medium text-white hover:text-brand">Contact</a></li>
         </ul>
     </nav>
 
@@ -75,12 +95,12 @@
                     to work with modern information systems.
                     <br><br>
                     Throughout my studies, I have developed skills in areas such as C# programming, software engineering, cybersecurity, <br> applied statistics, and web development. I enjoy learning new technologies and improving my problem-solving and critical-thinking abilities.
+
+                    During my studies, I have gained knowledge and experience in programming, web development, cybersecurity, software engineering, and applied statistics. I am always willing to learn new skills and improve my ability to think critically and solve problems.
                 </p>
             </article>
         </section>
        
-
-During my studies, I have gained knowledge and experience in programming, web development, cybersecurity, software engineering, and applied statistics. I am always willing to learn new skills and improve my ability to think critically and solve problems. -->
 
         <!-- Contact section -->
         <section id="contact">
@@ -91,10 +111,10 @@ During my studies, I have gained knowledge and experience in programming, web de
                 below.
             </p>
 
-            <form action="#" method="post">
+            <form action="#" method="post" class="mt-4 flex max-w-xl flex-col gap-4">
 
                 <!-- Name -->
-                <div>
+                <div class="flex flex-col gap-1">
                     <label for="name">Full Name:</label>
                     <input
                         type="text"
@@ -109,7 +129,7 @@ During my studies, I have gained knowledge and experience in programming, web de
                 <br>
 
                 <!-- Email -->
-                <div>
+                <div class="flex flex-col gap-1">
                     <label for="email">Email Address:</label>
                     <input
                         type="email"
@@ -122,7 +142,7 @@ During my studies, I have gained knowledge and experience in programming, web de
                 <br>
 
                 <!-- Phone -->
-                <div>
+                <div class="flex flex-col gap-1">
                     <label for="phone">Phone Number:</label>
                     <input
                         type="tel"
@@ -136,7 +156,7 @@ During my studies, I have gained knowledge and experience in programming, web de
                 <br>
 
                 <!-- Message -->
-                <div>
+                <div class="flex flex-col gap-1">
                     <label for="message">Message:</label><br>
                     <textarea
                         id="message"
@@ -150,24 +170,24 @@ During my studies, I have gained knowledge and experience in programming, web de
 
                 <br>
 
-                <button type="submit">Send Message</button>
+                <button type="submit" class="w-full rounded bg-brand px-5 py-2 font-semibold text-ink hover:bg-amber-400 sm:w-auto sm:self-start">Send Message</button>
 
             </form>
 
             <h3>Other Contact Information</h3>
 
-            <ul>
+            <ul class="contact-list">
                 <li>
                     Email:
-                    <a href="mailto:roger@gmail.com">
-                        roger@gmail.com
+                    <a href="mailto:rogerdomah1@gmail.com">
+                        rogerdomah1@gmail.com
                     </a>
                 </li>
 
                 <li>
                     Phone:
-                    <a href="tel:+1234567890">
-                        +1234567890
+                    <a href="tel:+231775753244">
+                        +231775753244
                     </a>
                 </li>
             </ul>
