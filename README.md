@@ -12,7 +12,7 @@ The website introduces me, presents my academic background and interests in Comp
 - **HTML5:** Used to create the structure and content of the website.
 - **CSS3:** Used to style the website and create responsive layouts.
 - **Tailwind CSS:** Used for utility-based styling, spacing and layout.
-- **JavaScript:** Used to configure Tailwind CSS through its CDN setup.
+- **JavaScript:** Used to configure custom Tailwind CSS theme colours through the CDN setup.
 
 ## 3. Website Features
 
@@ -24,9 +24,11 @@ The website introduces me, presents my academic background and interests in Comp
 - Contact form with built-in HTML input validation.
 - Responsive layout for mobile, tablet and desktop screens.
 
+**Note:** The contact form currently demonstrates HTML form validation. It does not send messages to a backend service.
+
 ## 4. Project Files
 
-| File | Purpose |
+| **File** | **Purpose** |
 |---|---|
 | `index.html` | Main webpage structure and content |
 | `style.css` | Custom styling and responsive layouts |
@@ -65,10 +67,11 @@ Flexbox is used for one-dimensional layouts, where elements are arranged in rows
 
 **CSS Grid**
 
-CSS Grid is used for two-dimensional layouts involving rows and columns. I used it for:
+CSS Grid is used for two-dimensional layouts involving rows and columns. In my project, I used it for:
 
-- Creating a two-column page layout on desktop screens.
-- Preparing a responsive grid structure that can be expanded as more portfolio content is added.
+- Creating a two-column layout for the Home and About sections on desktop screens.
+- Allowing the Article and Contact sections to span both columns.
+- Organising the page content in a structured and responsive layout.
 
 ### 6.3 Tailwind CSS
 
@@ -99,4 +102,4 @@ The AI-generated suggestions were reviewed and edited to suit my project and per
 
 Computer Information Systems Student
 
-Africa University, Zimbabwe
+Africa University, Zimbabwe.
