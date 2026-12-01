@@ -1,41 +1,50 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     
+
     <meta name="description"
           content="Personal profile and mini-portfolio of Roger Domah Jr, a Computer Information Systems student at Africa University.">
 
     <title>Roger Domah Jr | CIS Student Portfolio</title>
-      <script src="https://cdn.tailwindcss.com/3.4.17">
-         tailwind.config = {
-            theme: { extend: { colors: {
-                ink: "#14213d",
-                navy: "#1f3a68",
-                brand: "#fca311",
-                line: "#d5dbe6"
-            } } }
+
+    <!-- Tailwind CSS configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: "#14213d",
+                        navy: "#1f3a68",
+                        brand: "#fca311",
+                        line: "#d5dbe6"
+                    }
+                }
+            }
         };
-      </script>
-      <link rel="stylesheet" href="style.css">
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Header -->
     <header class="site-header">
-         <img src="./profilepic.jpg"
+        <img src="./profilepic.jpg"
              alt="Profile picture of Roger Domah Jr"
              class="avatar">
-         
-         <div >
-        <h1>Roger Domah Jr</h1>
-        <p class="school">Computer Information Systems Student </p>
-        <p class="role">Africa University | Technology Enthusiast</p>  
+
+        <div>
+            <h1>Roger Domah Jr</h1>
+            <p class="school">Computer Information Systems Student</p>
+            <p class="role">Africa University | Technology Enthusiast</p>
         </div>
-        
     </header>
 
     <!-- Navigation -->
@@ -56,21 +65,20 @@
             <h2>Welcome</h2>
             <p>
                 Welcome to my personal profile and mini-portfolio.
-                This website introduces who I am, my academic interests,
-                and my passion for technology.
+                This website introduces who I am, my academic background,
+                my interests, and my passion for technology.
             </p>
         </section>
 
         <!-- About section -->
         <section id="about">
             <h2>About Me</h2>
-
             <p>
-                I am a Computer Information Systems student at Africa
-                University with a passion for technology, web development,
-                databases, and programming. <br> I enjoy learning how computer
-                systems can be used to solve real-world problems and improve
-                the way people work and communicate.
+                I am a second-year Computer Information Systems student
+                at Africa University. I have a passion for technology,
+                web development, databases, and programming. I enjoy
+                learning how computer systems can solve real-world
+                problems and improve the way people work and communicate.
             </p>
         </section>
 
@@ -82,25 +90,29 @@
                 <h3>My Interest in Computer Information Systems</h3>
 
                 <p>
-                    My name is Roger Domah Jr. I am an undergraduate student
-                    at Africa University with an academic interest in
-                    Computer Information Systems (CIS).
+                    My name is Roger Domah Jr. I am a second-year Computer
+                    Information Systems student at Africa University.
+                    I am interested in programming, software development,
+                    databases, and cybersecurity.
                 </p>
 
                 <p>
-                    I am passionate about technology, computer systems,
-                    programming, and learning how digital solutions can
-                    solve real-world problems. <br> My studies are helping me
-                    develop the technical and problem-solving skills needed
-                    to work with modern information systems.
-                    <br><br>
-                    Throughout my studies, I have developed skills in areas such as C# programming, software engineering, cybersecurity, <br> applied statistics, and web development. I enjoy learning new technologies and improving my problem-solving and critical-thinking abilities.
+                    My studies are helping me develop technical,
+                    problem-solving, and critical-thinking skills.
+                    I have gained knowledge in areas such as C# programming,
+                    software engineering, cybersecurity, applied statistics,
+                    and web development.
+                </p>
 
-                    During my studies, I have gained knowledge and experience in programming, web development, cybersecurity, software engineering, and applied statistics. I am always willing to learn new skills and improve my ability to think critically and solve problems.
+                <p>
+                    I enjoy learning new technologies and discovering how
+                    digital solutions can address real-world challenges.
+                    My goal is to continue improving my skills and use my
+                    knowledge to contribute to the development of useful
+                    information systems.
                 </p>
             </article>
         </section>
-       
 
         <!-- Contact section -->
         <section id="contact">
@@ -111,69 +123,71 @@
                 below.
             </p>
 
-            <form action="#" method="post" class="mt-4 flex max-w-xl flex-col gap-4">
+            <!-- Contact form -->
+            <form action="#" method="post"
+                  class="mt-4 flex max-w-xl flex-col gap-4">
 
-                <!-- Name -->
                 <div class="flex flex-col gap-1">
                     <label for="name">Full Name:</label>
                     <input
                         type="text"
                         id="name"
                         name="name"
-                        required
+                        placeholder="Enter your full name"
                         minlength="2"
                         maxlength="50"
+                        autocomplete="name"
+                        required
                     >
                 </div>
 
-                <br>
-
-                <!-- Email -->
                 <div class="flex flex-col gap-1">
                     <label for="email">Email Address:</label>
                     <input
                         type="email"
                         id="email"
                         name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
                         required
                     >
                 </div>
 
-                <br>
-
-                <!-- Phone -->
                 <div class="flex flex-col gap-1">
                     <label for="phone">Phone Number:</label>
                     <input
                         type="tel"
                         id="phone"
                         name="phone"
+                        placeholder="Enter your phone number"
                         pattern="[0-9+() -]{7,20}"
+                        autocomplete="tel"
                         required
                     >
                 </div>
 
-                <br>
-
-                <!-- Message -->
                 <div class="flex flex-col gap-1">
-                    <label for="message">Message:</label><br>
+                    <label for="message">Message:</label>
                     <textarea
                         id="message"
                         name="message"
                         rows="6"
-                        cols="40"
                         minlength="10"
+                        placeholder="Write your message here"
                         required
                     ></textarea>
                 </div>
 
-                <br>
-
-                <button type="submit" class="w-full rounded bg-brand px-5 py-2 font-semibold text-ink hover:bg-amber-400 sm:w-auto sm:self-start">Send Message</button>
+                <button
+                    type="submit"
+                    class="w-full rounded bg-brand px-5 py-2 font-semibold text-ink hover:bg-amber-400 sm:w-auto sm:self-start"
+                >
+                    Send Message
+                </button>
 
             </form>
 
+            <!-- Other contact information -->
             <h3>Other Contact Information</h3>
 
             <ul class="contact-list">
