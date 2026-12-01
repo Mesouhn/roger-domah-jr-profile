@@ -39,7 +39,9 @@
 <body>
 
     <!-- Header -->
-    <header class="site-header" id="home">
+    <header
+        class="site-header flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left"
+        id="home">
 
         <img
             src="./profilepic.jpg"
@@ -70,28 +72,28 @@
 
             <li>
                 <a href="#home"
-                    class="font-medium text-white hover:text-brand">
+                    class="font-medium text-white hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
                     Home
                 </a>
             </li>
 
             <li>
                 <a href="#about"
-                    class="font-medium text-white hover:text-brand">
+                    class="font-medium text-white hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
                     About Me
                 </a>
             </li>
 
             <li>
                 <a href="#article"
-                    class="font-medium text-white hover:text-brand">
+                    class="font-medium text-white hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
                     Article
                 </a>
             </li>
 
             <li>
                 <a href="#contact"
-                    class="font-medium text-white hover:text-brand">
+                    class="font-medium text-white hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
                     Contact
                 </a>
             </li>
@@ -181,7 +183,7 @@
             <form
                 action="#"
                 method="post"
-                class="mt-4 flex max-w-xl flex-col gap-4"
+                class="mt-4 flex w-full max-w-xl flex-col gap-4"
             >
 
                 <div class="flex flex-col gap-1">
@@ -250,7 +252,7 @@
 
                 <button
                     type="submit"
-                    class="w-full rounded bg-brand px-5 py-2 font-semibold text-ink hover:bg-amber-400 sm:w-auto sm:self-start"
+                    class="w-full rounded bg-brand px-5 py-2 font-semibold text-ink transition-colors hover:bg-amber-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy sm:w-auto sm:self-start"
                 >
                     Send Message
                 </button>
