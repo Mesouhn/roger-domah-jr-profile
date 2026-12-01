@@ -1,105 +1,61 @@
 
-# Roger Domah Jr – Personal Portfolio
+## Responsive Notes
 
-## 1. Project Overview
+### 1. Breakpoints Tested
 
-This project is a personal profile and mini-portfolio website developed as part of my Web Technologies coursework at Africa University.
+I tested my portfolio website using the browser's device toolbar at three screen widths:
 
-The website introduces me, presents my academic background and interests in Computer Information Systems, and provides contact information.
+- **375px – Mobile:** Checked that the content fits smaller screens, navigation links remain accessible, and the contact form does not overflow.
+- **768px – Tablet:** Checked the header alignment, spacing, typography, and overall layout.
+- **1280px – Desktop:** Checked the two-column CSS Grid layout and the presentation of the Article and Contact sections.
 
-## 2. Technologies Used
+The website displayed correctly at all three screen sizes, without horizontal scrolling, overlapping text, or broken navigation.
 
-- **HTML5:** Used to create the structure and content of the website.
-- **CSS3:** Used to style the website and create responsive layouts.
-- **Tailwind CSS:** Used for utility-based styling, spacing and layout.
-- **JavaScript:** Used to configure custom Tailwind CSS theme colours through the CDN setup.
+### 2. Flexbox Layout
 
-## 3. Website Features
+I used Flexbox for the profile header and navigation layout.
 
-- Personal profile with a profile picture.
-- Navigation links to different sections.
-- About Me information.
-- Article section describing my interest in Computer Information Systems.
-- Contact information, including email and telephone links.
-- Contact form with built-in HTML input validation.
-- Responsive layout for mobile, tablet and desktop screens.
+- The profile header uses Tailwind Flexbox utilities to align the profile image and personal information.
+- The navigation uses Flexbox to arrange links, allow wrapping, and maintain consistent spacing.
+- Flexbox makes these sections adaptable to different screen sizes.
 
-**Note:** The contact form currently demonstrates HTML form validation. It does not send messages to a backend service.
+### 3. CSS Grid Layout
 
-## 4. Project Files
+I used CSS Grid in the main content area for desktop screens.
 
-| **File** | **Purpose** |
-|---|---|
-| `index.html` | Main webpage structure and content |
-| `style.css` | Custom styling and responsive layouts |
-| `profilepic.jpg` | Personal profile picture |
-| `PROMPT_LOG.md` | Documents AI assistance and editing |
-| `README.md` | Project documentation |
+The layout uses:
 
-## 5. How to View the Website
+- `grid-template-columns: repeat(2, minmax(0, 1fr))`
+- `gap` for consistent spacing.
+- `grid-column: 1 / -1` to make the Article and Contact sections span both columns.
 
-1. Download or clone the project repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html` in a web browser.
-4. Alternatively, use the Live Server extension in Visual Studio Code.
+This creates a structured two-column layout on larger screens while maintaining a single-column layout on smaller screens.
 
-## 6. Responsive Design Notes
+### 4. Tailwind CSS Utilities
 
-### 6.1 Breakpoints Tested
+I used Tailwind CSS utilities in the following sections:
 
-I tested my portfolio website using the browser's device toolbar at three different screen widths:
+- **Profile Header:** Uses `flex`, `flex-col`, `items-center`, `gap-4`, `sm:flex-row`, and `sm:text-left`.
+- **Navigation:** Uses `flex`, `flex-wrap`, `justify-center`, `gap-x-6`, and responsive `md:` utilities.
+- **Contact Form:** Uses `flex`, `flex-col`, `gap-4`, and `w-full`.
+- **Submit Button:** Uses `sm:w-auto` and `sm:self-start` for responsive positioning.
 
-- **375px – Mobile:** Checked that the content fits smaller screens and navigation links remain accessible.
-- **768px – Tablet:** Checked spacing, typography and layout adjustments.
-- **1280px – Desktop:** Checked the wider two-column layout and overall page presentation.
+### 5. CSS and Tailwind Integration
 
-The website displayed correctly at these sizes, with no horizontal scrolling, overlapping text or navigation problems.
+I used an external `style.css` file to manage the website's colour scheme, typography, box model, section styling, form appearance, and custom media queries.
 
-### 6.2 Flexbox vs. CSS Grid
+Tailwind CSS utilities handle selected layout and responsive styling in the HTML.
 
-**Flexbox**
+This separation keeps the project organised and avoids unnecessary duplication of styling responsibilities.
 
-Flexbox is used for one-dimensional layouts, where elements are arranged in rows or columns. In my project, I used it for:
+### 6. Mobile-First Design
 
-- Aligning my profile picture beside my personal information in the header.
-- Arranging navigation links.
-- Organising the contact form fields vertically using Tailwind CSS utilities.
+The website uses a mobile-first approach. Base styles are applied to smaller screens first, followed by custom media queries at 768px and 1280px.
 
-**CSS Grid**
+This ensures that the portfolio adapts to mobile phones, tablets, and desktop computers.
 
-CSS Grid is used for two-dimensional layouts involving rows and columns. In my project, I used it for:
+### 7. Testing and Code Quality
 
-- Creating a two-column layout for the Home and About sections on desktop screens.
-- Allowing the Article and Contact sections to span both columns.
-- Organising the page content in a structured and responsive layout.
+I tested the website at 375px, 768px, and 1280px using the browser's device toolbar.
 
-### 6.3 Tailwind CSS
-
-I used Tailwind CSS utility classes to style parts of my website, including the navigation bar, spacing, header elements and contact form.
-
-I also created a custom stylesheet (`style.css`) to control the website's colours, typography, section cards, footer, responsive layouts and other visual elements.
-
-### 6.4 Mobile-First Responsive Design
-
-My CSS uses a mobile-first approach. The default styles are designed for smaller screens, while media queries adjust the layout for larger devices.
-
-I used the following breakpoints:
-
-- **768px** for tablets.
-- **1280px** for desktop screens.
-
-This approach helps make the portfolio accessible and usable across different screen sizes.
-
-## 7. AI Tools Used
-
-ChatGPT was used to assist with improving the biography, reviewing HTML structure, explaining CSS concepts and supporting the development process.
-
-The AI-generated suggestions were reviewed and edited to suit my project and personal information. Details of the AI assistance are provided in `PROMPT_LOG.md`.
-
-## 8. Author
-
-**Roger Domah Jr.**
-
-Computer Information Systems Student
-
-Africa University, Zimbabwe.
+I also checked the navigation, contact form, image display, and page layout.
