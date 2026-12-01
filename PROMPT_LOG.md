@@ -1,74 +1,49 @@
- #AI prompt log
 
- 1.<!-- #1 <!DOCTYPE html>
-<!-- <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
- <header>
-    <h1>Roger Domah Jr</h1>
-    <p>Program: Computer Information System</p>
- </header>
+# AI Prompt Log
 
- <nav>
-     <p>
-        <a href="home">Home</a>
-        <a href="about">Work</a>
-        <a href="article">Article</a> -->
-        <!-- <a href="contact">Contact</a>
-        </p> -->
- <!-- </nav>
+## 1. Initial HTML Structure
 
- <main>
-     <section >
-            <h2>About Me</h2>
-            <p>I am a Computer Information Student with passion 
-                for web development and database</p>
-        </section>
-          <ul>
-    
-    <li>
-      Contact me at <a href="mailto:roger@gmail.com">my email address</a>
-    </li>
-    <li>Dial <a href="tel:+1234567890">my phone number</a></li>
-    </ul>
-  
+**Purpose:** To create the first version of my personal profile webpage.
 
-         
-        &nbsp;
-         <form action="">
-            <label for="number">Phone number</label>
-            <input type="number" id="" min="18" max="50"
-             style="padding-right: 90px;">
+**Original work:** I started by writing a basic HTML document containing:
+- My name and academic programme.
+- Navigation links.
+- An About Me section.
+- Email and telephone contact links.
+- A basic contact form.
 
-            <button type="submit" style="padding-right: 90px;">Send</button>
-        </form>
+**Challenges identified:**
+- Some navigation links did not point to the correct sections.
+- Some HTML elements were incorrectly structured.
+- The contact form had incomplete labels and input attributes.
+- The page needed better semantic structure and accessibility.
 
-     <li><a href="/">Back Home</a></li> -->
-         
-        
- <!-- </main> 
-</body>
-</html> --> -->
+## 2. AI-Generated Biography
 
-#2. AI version <!-- My name is Roger Domah Jr., and I am a student at Africa University pursuing Computer Information Systems. I have a strong interest in technology and enjoy exploring how computers and software can be used to solve everyday problems.
-<!-- Throughout my studies, I have developed skills in areas such as C# programming, software engineering, cybersecurity, applied statistics, and web development. I enjoy learning new technologies and improving my problem-solving and critical-thinking abilities. -->
-<!-- 4. Edited version<!-- <p> -->
-                    <!-- My name is Roger Domah Jr. I am an undergraduate student
-                    at Africa University with an academic interest in
-                    Computer Information Systems (CIS).
-                </p>
+**Tool used:** ChatGPT
 
-                <p>
-                    I am passionate about technology, computer systems,
-                    programming, and learning how digital solutions can
-                    solve real-world problems. <br> My studies are helping me
-                    develop the technical and problem-solving skills needed
-                    to work with modern information systems.
-                    <br><br>
-                    Throughout my studies, I have developed skills in areas such as C# programming, software engineering, cybersecurity, <br> applied statistics, and web development. I enjoy learning new technologies and improving my problem-solving and critical-thinking abilities.
-                </p> -->
- -->
+**Prompt/content provided:** I provided information about myself as a Computer Information Systems student at Africa University and requested assistance in developing a professional biography.
+
+**AI-generated version:**
+
+"My name is Roger Domah Jr., and I am a student at Africa University pursuing Computer Information Systems. I have a strong interest in technology and enjoy exploring how computers and software can be used to solve everyday problems.
+
+Throughout my studies, I have developed skills in areas such as C# programming, software engineering, cybersecurity, applied statistics, and web development. I enjoy learning new technologies and improving my problem-solving and critical-thinking abilities."
+
+## 3. My Edited Version
+
+After reviewing the AI-generated biography, I edited the content to make it more suitable for my personal portfolio.
+
+**Edited version:**
+
+"My name is Roger Domah Jr. I am an undergraduate student at Africa University with an academic interest in Computer Information Systems (CIS).
+
+I am passionate about technology, computer systems, programming, and learning how digital solutions can solve real-world problems. My studies are helping me develop the technical and problem-solving skills needed to work with modern information systems.
+
+Throughout my studies, I have developed skills in areas such as C# programming, software engineering, cybersecurity, applied statistics, and web development. I enjoy learning new technologies and improving my problem-solving and critical-thinking abilities."
+
+## 4. Reflection on AI Usage
+
+AI helped me improve the wording and presentation of my biography. However, I reviewed and edited the generated content to make sure it reflected my academic background, interests, and personal goals.
+
+This process helped me understand that AI can support web development and content creation, but its output should always be reviewed and adapted by the developer.

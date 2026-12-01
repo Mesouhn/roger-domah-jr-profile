@@ -1,16 +1,22 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Personal profile and mini-portfolio of Roger Domah Jr, a Computer Information Systems student at Africa University.">
+        content="Personal profile and mini-portfolio of Roger Domah Jr, a Computer Information Systems student at Africa University.">
+
+    <meta name="author" content="Roger Domah Jr">
 
     <title>Roger Domah Jr | CIS Student Portfolio</title>
 
-    <!-- Tailwind CSS configuration -->
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Configuration -->
     <script>
         tailwind.config = {
             theme: {
@@ -26,8 +32,6 @@
         };
     </script>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
@@ -35,44 +39,88 @@
 <body>
 
     <!-- Header -->
-    <header class="site-header">
-        <img src="./profilepic.jpg"
-             alt="Profile picture of Roger Domah Jr"
-             class="avatar">
+    <header class="site-header" id="home">
+
+        <img
+            src="./profilepic.jpg"
+            alt="Profile picture of Roger Domah Jr"
+            class="avatar"
+            width="140"
+            height="140"
+        >
 
         <div>
             <h1>Roger Domah Jr</h1>
-            <p class="school">Computer Information Systems Student</p>
-            <p class="role">Africa University | Technology Enthusiast</p>
+
+            <p class="school">
+                Computer Information Systems Student
+            </p>
+
+            <p class="role">
+                Africa University | Technology Enthusiast
+            </p>
         </div>
+
     </header>
 
     <!-- Navigation -->
     <nav aria-label="Main navigation">
-        <ul class="flex flex-wrap justify-center gap-x-6 gap-y-1 px-4 py-3 md:justify-start md:px-12">
-            <li><a href="#home" class="font-medium text-white hover:text-brand">Home</a></li>
-            <li><a href="#about" class="font-medium text-white hover:text-brand">About Me</a></li>
-            <li><a href="#article" class="font-medium text-white hover:text-brand">Article</a></li>
-            <li><a href="#contact" class="font-medium text-white hover:text-brand">Contact</a></li>
+
+        <ul class="flex flex-wrap justify-center gap-x-6 gap-y-2 px-4 py-3 md:justify-start md:px-12">
+
+            <li>
+                <a href="#home"
+                    class="font-medium text-white hover:text-brand">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#about"
+                    class="font-medium text-white hover:text-brand">
+                    About Me
+                </a>
+            </li>
+
+            <li>
+                <a href="#article"
+                    class="font-medium text-white hover:text-brand">
+                    Article
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact"
+                    class="font-medium text-white hover:text-brand">
+                    Contact
+                </a>
+            </li>
+
         </ul>
+
     </nav>
 
-    <!-- Main content -->
+    <!-- Main Content -->
     <main>
 
-        <!-- Home section -->
-        <section id="home">
+        <!-- Home Section -->
+        <section id="welcome">
+
             <h2>Welcome</h2>
+
             <p>
                 Welcome to my personal profile and mini-portfolio.
                 This website introduces who I am, my academic background,
                 my interests, and my passion for technology.
             </p>
+
         </section>
 
-        <!-- About section -->
+        <!-- About Section -->
         <section id="about">
+
             <h2>About Me</h2>
+
             <p>
                 I am a second-year Computer Information Systems student
                 at Africa University. I have a passion for technology,
@@ -80,13 +128,16 @@
                 learning how computer systems can solve real-world
                 problems and improve the way people work and communicate.
             </p>
+
         </section>
 
-        <!-- Article section -->
+        <!-- Article Section -->
         <section id="article">
+
             <h2>Article</h2>
 
             <article>
+
                 <h3>My Interest in Computer Information Systems</h3>
 
                 <p>
@@ -111,11 +162,14 @@
                     knowledge to contribute to the development of useful
                     information systems.
                 </p>
+
             </article>
+
         </section>
 
-        <!-- Contact section -->
+        <!-- Contact Section -->
         <section id="contact">
+
             <h2>Contact Me</h2>
 
             <p>
@@ -123,12 +177,17 @@
                 below.
             </p>
 
-            <!-- Contact form -->
-            <form action="#" method="post"
-                  class="mt-4 flex max-w-xl flex-col gap-4">
+            <!-- Contact Form -->
+            <form
+                action="#"
+                method="post"
+                class="mt-4 flex max-w-xl flex-col gap-4"
+            >
 
                 <div class="flex flex-col gap-1">
+
                     <label for="name">Full Name:</label>
+
                     <input
                         type="text"
                         id="name"
@@ -139,22 +198,28 @@
                         autocomplete="name"
                         required
                     >
+
                 </div>
 
                 <div class="flex flex-col gap-1">
+
                     <label for="email">Email Address:</label>
+
                     <input
                         type="email"
                         id="email"
                         name="email"
-                        placeholder="Enter your email"
+                        placeholder="Enter your email address"
                         autocomplete="email"
                         required
                     >
+
                 </div>
 
                 <div class="flex flex-col gap-1">
+
                     <label for="phone">Phone Number:</label>
+
                     <input
                         type="tel"
                         id="phone"
@@ -164,18 +229,23 @@
                         autocomplete="tel"
                         required
                     >
+
                 </div>
 
                 <div class="flex flex-col gap-1">
+
                     <label for="message">Message:</label>
+
                     <textarea
                         id="message"
                         name="message"
                         rows="6"
                         minlength="10"
+                        maxlength="1000"
                         placeholder="Write your message here"
                         required
                     ></textarea>
+
                 </div>
 
                 <button
@@ -187,10 +257,11 @@
 
             </form>
 
-            <!-- Other contact information -->
+            <!-- Other Contact Information -->
             <h3>Other Contact Information</h3>
 
             <ul class="contact-list">
+
                 <li>
                     Email:
                     <a href="mailto:rogerdomah1@gmail.com">
@@ -204,6 +275,7 @@
                         +231775753244
                     </a>
                 </li>
+
             </ul>
 
         </section>
@@ -212,7 +284,11 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Roger Domah Jr. All rights reserved.</p>
+
+        <p>
+            &copy; 2026 Roger Domah Jr. All rights reserved.
+        </p>
+
     </footer>
 
 </body>
